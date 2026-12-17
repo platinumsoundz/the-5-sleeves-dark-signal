@@ -42,3 +42,23 @@ MakeHuman Ajaye/Korb/Ella proof.
 Dark is Kael-only and Cipher Ajaye-only in canon; operatives are
 Wind/Water/Earth/Fire; Dark Signal/Multiverse are non-canon exceptions.
 No vampires/werewolves/witches/magicians/superheroes.
+
+## Realistic asset catalogues (2026-12-17)
+Platinum: replace more assets with realistic ones, free, big catalogues.
+Live-checked via public APIs 2026-12-17:
+- **Poly Haven** (CC0-1.0): 522 models / 876 textures / 1,004 HDRIs.
+  Wired in Three.js + Multiverse: 10 realistic PBR props
+  (barrel_03, wine_barrel_01, grass_medium_02, fern_02,
+  painted_wooden_bench, wooden_crate_01, stone_fire_pit,
+  street_lamp_01, rock_07, Lantern_01; 1k textures) replace KayKit
+  barrel/crate/bench/bush/rock/lamp at medium tier+, KayKit fallback
+  below rank/offline; kloofendal_48d_partly_cloudy_puresky 1k HDRI
+  replaces indoor RoomEnvironment reflections at medium+.
+- **ambientCG** (CC0-1.0): 2,502 materials/models/HDRIs — next
+  pipeline for ground/wall PBR texture sets, not wired yet.
+- **MakeHuman** system assets (CC0): locked realistic character base.
+- Sketchfab CC0: huge but per-asset licence verification only;
+  Quaternius/Kenney remain stylised filler, not the realistic layer.
+This repo: catalogue recorded; runtime wiring follows the
+Three.js/Multiverse module when this game next gets an environment
+pass. No paid assets, no non-CC0 runtime downloads.
