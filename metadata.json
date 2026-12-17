@@ -2,5 +2,5 @@
   "name": "Sleeves: Dark Signal",
   "description": "A non-canon multiverse horror-stealth spin-off of The 5 Sleeves.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }
